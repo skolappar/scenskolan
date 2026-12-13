@@ -32,10 +32,10 @@ Cirkusdirektören: Vem är det barnet?!
 SCEN 3
 Pippi: Titta på mig! Jag kan dansa på linan!
 (Publiken jublar)
-Stark Man: Finns det någon som vågar brottas med mig?
+Starke Adolf: Finns det någon som vågar brottas med mig?
 Pippi: Jag! Jag är ganska stark!
 Tommy: Pippi är världens starkaste!
-(Pippi lyfter upp den starke mannen)
+(Pippi lyfter upp Starke Adolf)
 Annika: Hon vann! Hon vann!
 Alla: (tillsammans) Hurra för Pippi!`
   },
@@ -43,17 +43,17 @@ Alla: (tillsammans) Hurra för Pippi!`
     title: "Emil i snickarboa",
     description: "Emil har gjort bus igen",
     content: `SCEN 1
-Lansen: EMIL! Kom hit genast!
+Anton: EMIL! Kom hit genast!
 Emil: Ja, pappa?
 (Emil kommer in med oskyldigt ansikte)
-Lansen: Vem har släppt ut alla grisar?
+Anton: Vem har släppt ut alla grisar?
 Emil: Det var inte meningen...
-Alma: Stackars lansen, nu blir du alldeles röd i ansiktet!
+Alma: Stackars Anton, nu blir du alldeles röd i ansiktet!
 Alfred: Jag tyckte det var lite roligt faktiskt.
 Ida: Emil gör alltid bus!
 
 SCEN 2
-Lansen: Nu får du sitta i snickarboa!
+Anton: Nu får du sitta i snickarboa!
 Emil: Men pappa! Jag ville bara hjälpa grisarna!
 (Emil går in i snickarboden)
 Alfred: Jag smyger dit med lite mat sen, Emil.
@@ -80,7 +80,7 @@ Ronja: Vem är du? Vad gör du i min skog?
 Birk: Din skog? Det är min skog!
 (De stirrar argt på varandra)
 Ronja: Jag är Ronja Rövardotter! Mattis är min far!
-Birk: Och jag är Birk Borkason! Vi är fiender!
+Birk: Och jag är Birk Borkasson! Vi är fiender!
 Ronja: Fiender? Varför då?
 Birk: Det har vi alltid varit!
 
@@ -205,7 +205,7 @@ Båda: (tittar på stjärnorna) Vi klarar allt tillsammans.`
     description: "En pojke hittar sitt hem",
     content: `SCEN 1
 Bo: Var är jag? Det här är inte Stockholm!
-Ande: Du är i landet Längesen Boransen.
+Ande: Du är i Landet i Fjärran.
 (Bo ser sig omkring förundrat)
 Bo: Men hur kom jag hit? Jag satt ju på en bänk i parken!
 Ande: Du blev kallad hit. Någon väntar på dig.

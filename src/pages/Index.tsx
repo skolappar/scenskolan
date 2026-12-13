@@ -426,7 +426,7 @@ Pippi: Vi går på cirkus!`}
         </header>
         
         <div className="flex flex-1">
-          <main className="flex-1 p-4 md:p-6">
+          <main className="flex-1 min-w-0 p-4 md:p-6">
             <ScriptDisplay
               currentScene={currentScene || 'all'}
               characters={characters}
